@@ -1,3 +1,7 @@
+<p><img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&labelColor=2b2b2b&logo=mysql&logoColor=white" alt="SQL">
+<img src="https://img.shields.io/badge/Database%20Design-0b7285?style=flat-square&labelColor=2b2b2b" alt="Database Design">
+<img src="https://img.shields.io/badge/ERD-6b7280?style=flat-square&labelColor=2b2b2b" alt="ERD"></p>
+
 ## 📌 Project Overview
 
 This project represents a complete database engineering workflow for a **Company Management System**, implemented as part of an ITI task.
